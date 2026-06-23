@@ -1,0 +1,6 @@
+{
+  "appId": "com.agape.app",
+  "appName": "Agape",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
